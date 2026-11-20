@@ -1,0 +1,38 @@
+
+{
+  "resident_id": "demo_001",
+  "name": "Mary",
+  "age": 82,
+  "language": "English",
+  "consent": {
+    "ai_conversation": false,
+    "personalization": false,
+    "family_data_sharing": false
+  },
+  "preferences": {
+    "hobbies": [
+      "Gardening",
+      "Classical music",
+      "Baking"
+    ],
+    "favorite_music": "Piano",
+    "favorite_activity": "Gardening",
+    "preferred_conversation_time": "Morning",
+    "communication_style": "Slow and friendly"
+  },
+  "family": {
+    "daughter": {
+      "name": "Sarah",
+      "relationship": "Daughter",
+      "approved_memories": [
+        "Mary and Sarah used to bake apple pies together.",
+        "Sarah loves Mary's rose garden."
+      ]
+    }
+  },
+  "companion": {
+    "name": "Sunny",
+    "voice": "Synthetic",
+    "personality": "Warm, patient, respectful"
+  }
+}
