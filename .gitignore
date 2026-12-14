@@ -13,3 +13,5 @@ backend/resident_profile_fa_demo.json
 __pycache__/
 .venv/
 .vscode/
+
+.pytest_cache/
