@@ -1,0 +1,38 @@
+
+{
+    "resident_id": "fictional_001",
+    "profile_version": "1.0",
+    "profile_status": "approved",
+    "language": {
+        "primary": "Persian",
+        "locale": "fa-IR",
+        "respond_in": "Persian"
+    },
+    "identity": {
+        "display_name": "آقای احمدی",
+        "former_profession": "معلم بازنشسته"
+    },
+    "preferences": {
+        "interests": [
+            "باغبانی",
+            "موسیقی سنتی",
+            "شعر فارسی",
+            "طبیعت"
+        ]
+    },
+    "communication_preferences": {
+        "tone": "محترمانه و صمیمی",
+        "speaking_speed": "slow",
+        "sentence_length": "short",
+        "ask_one_question_at_a_time": true
+    },
+    "consent": {
+        "ai_conversation": true,
+        "personalization": true,
+        "cloud_processing": true,
+        "long_term_memory": false,
+        "family_data_sharing": false,
+        "health_journal": false,
+        "doctor_data_sharing": false
+    }
+}
